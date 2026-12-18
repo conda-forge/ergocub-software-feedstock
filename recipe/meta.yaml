@@ -1,4 +1,4 @@
-{% set version = "0.9.0" %}
+{% set version = "0.10.0" %}
 
 package:
   name: ergocub-software-split
@@ -6,12 +6,12 @@ package:
 
 source:
   - url: https://github.com/icub-tech-iit/ergocub-software/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 6172efd6224b7fc039569e55c79958f9aee744e416aeb1a17c946e50ec40b992
+    sha256: 7dc381f74922ed7b0752587539225af4719d689650b02773b5b68b94d2bfe276
     patches:
       - 385.patch
 
 build:
-  number: 2
+  number: 0
 
 outputs:
   - name: ergocub-models
