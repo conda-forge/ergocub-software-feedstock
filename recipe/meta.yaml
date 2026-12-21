@@ -7,8 +7,6 @@ package:
 source:
   - url: https://github.com/icub-tech-iit/ergocub-software/archive/refs/tags/v{{ version }}.tar.gz
     sha256: 7dc381f74922ed7b0752587539225af4719d689650b02773b5b68b94d2bfe276
-    patches:
-      - 385.patch
 
 build:
   number: 0
